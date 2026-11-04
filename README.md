@@ -1,3 +1,3 @@
-# Yonatan Volsky Site
+# yonatanvolsky.com
 
-Personal website for Yonatan Volsky.
+Static site. Deployed on Vercel (project: yonatanvolsky).

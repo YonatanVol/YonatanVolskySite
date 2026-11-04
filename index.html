@@ -1,44 +1,216 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" dir="ltr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Yonatan Volsky</title>
-  <link rel="stylesheet" href="style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Yonatan Volsky</title>
+<meta name="description" content="Yonatan Volsky builds websites, apps and AI automations for businesses. One person from Tel Aviv–Jaffa, start to finish. English, Hebrew, Russian.">
+<link rel="canonical" href="https://yonatanvolsky.com/">
+<link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/?lang=en">
+<link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/?lang=he">
+<link rel="alternate" hreflang="ru" href="https://yonatanvolsky.com/?lang=ru">
+<link rel="alternate" hreflang="x-default" href="https://yonatanvolsky.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Yonatan Volsky">
+<meta property="og:description" content="Websites, apps and AI automations, built by one person from Jaffa, start to finish.">
+<meta property="og:url" content="https://yonatanvolsky.com">
+<meta property="og:image" content="https://yonatanvolsky.com/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#071A2B">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;500;900&family=Rubik:ital,wght@0,300;0,400;0,500;0,600;0,800;1,300&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;500;900&family=Rubik:ital,wght@0,300;0,400;0,500;0,600;0,800;1,300&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;500;900&family=Rubik:ital,wght@0,300;0,400;0,500;0,600;0,800;1,300&display=swap"></noscript>
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Yonatan Volsky","alternateName":["יונתן וולסקי","Йонатан Вольский"],"url":"https://yonatanvolsky.com","email":"mailto:yonatanes1@gmail.com","jobTitle":"Developer","description":"Builds websites, apps and AI automations for businesses.","address":{"@type":"PostalAddress","addressLocality":"Tel Aviv–Jaffa","addressCountry":"IL"},"knowsLanguage":["en","he","ru"],"knowsAbout":["Web development","AI automation","Python","JavaScript","SQL"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Holon Institute of Technology"},"worksFor":{"@type":"Organization","name":"BuzzTech"}}
+</script>
 </head>
 <body>
-  <main class="container">
-    <section class="hero">
-      <h1>Yonatan Volsky</h1>
-      <p class="subtitle">Computer Science Student · Junior Software Developer</p>
-      <p>
-        Hi, I’m Yonatan. I study Computer Science at HIT and I’m building my path
-        into software development.
-      </p>
+<a class="skip" href="#work" data-i="skip">Skip to work</a>
 
-      <div class="buttons">
-        <a href="mailto:yonatanes1@gmail.com">Contact Me</a>
-        <a href="https://github.com/YonatanVol" target="_blank">GitHub</a>
+<svg class="svg-defs" aria-hidden="true" width="0" height="0">
+  <filter id="liquid" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+    <feTurbulence id="liquidTurb" type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="2" seed="3" result="noise"/>
+    <feDisplacementMap id="liquidMap" in="SourceGraphic" in2="noise" scale="0" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</svg>
+
+<!-- Loader: the one orchestrated moment -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-word" id="loaderWord"></div>
+  <div class="loader-line"><i id="loaderBar"></i></div>
+</div>
+
+<div class="cursor" id="cursor" aria-hidden="true"><span class="cursor-dot"></span><span class="cursor-ring"></span><span class="cursor-label" id="cursorLabel"></span></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" data-mag>yonatan<b>.</b>volsky</a>
+  <nav class="nav-links" aria-label="Sections">
+    <a href="#work" data-i="nav_work" data-mag></a>
+    <a href="#services" data-i="nav_services" data-mag></a>
+    <a href="#about" data-i="nav_about" data-mag></a>
+    <a href="#contact" data-i="nav_contact" data-mag></a>
+  </nav>
+  <div class="nav-right">
+    <button class="sound" id="soundBtn" aria-pressed="false" data-mag><span class="sound-bars"><i></i><i></i><i></i><i></i></span><span data-i="sound"></span></button>
+    <div class="lang" role="group" aria-label="Language">
+      <button data-lang="en" class="on">EN</button>
+      <button data-lang="he">עב</button>
+      <button data-lang="ru">RU</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <canvas id="sea" class="sea" aria-hidden="true"></canvas>
+  <canvas id="spray" class="spray" aria-hidden="true"></canvas>
+  <div class="hero-grain"></div>
+  <div class="hero-inner">
+    <p class="hero-where"><span data-i="hero_where"></span><span class="hero-clock" id="clock"></span></p>
+    <h1 class="hero-name" id="heroName">
+      <span class="hn-line"><span class="hn-word" data-i="hero_first"></span></span>
+      <span class="hn-line"><span class="hn-word" data-i="hero_last"></span></span>
+    </h1>
+    <div class="hero-foot">
+      <p class="hero-sub" data-i="hero_sub"></p>
+      <a class="hero-cta" href="#work" data-mag><span data-i="hero_cta"></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 4v16m0 0 6-6m-6 6-6-6"/></svg></a>
+    </div>
+  </div>
+  <p class="hero-hint" data-i="hero_hint"></p>
+</section>
+
+<!-- STATEMENT -->
+<section class="statement" id="statement">
+  <p class="statement-text" data-i="statement" data-split></p>
+</section>
+
+<!-- WORK -->
+<section class="work" id="work">
+  <div class="work-head">
+    <h2 class="h2" data-i="work_h"></h2>
+    <p class="lead" data-i="work_p"></p>
+  </div>
+  <div class="work-track" id="workTrack">
+    <div class="work-rail" id="workRail"></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="services-head">
+    <h2 class="h2" data-i="sv_h"></h2>
+    <p class="lead" data-i="sv_p"></p>
+  </div>
+  <div class="sv-list" id="svList">
+    <article class="sv" data-k="web">
+      <div class="sv-row"><h3 data-i="s1h"></h3><p data-i="s1p"></p></div>
+      <div class="sv-vis sv-vis-web" aria-hidden="true">
+        <div class="win"><div class="win-bar"><i></i><i></i><i></i></div><div class="win-body"><div class="sk sk-h"></div><div class="sk sk-p"></div><div class="sk sk-p short"></div><div class="sk-grid"><div class="sk sk-c"></div><div class="sk sk-c"></div><div class="sk sk-c"></div></div></div></div>
       </div>
-    </section>
+    </article>
+    <article class="sv" data-k="ai">
+      <div class="sv-row"><h3 data-i="s2h"></h3><p data-i="s2p"></p></div>
+      <div class="sv-vis sv-vis-ai" aria-hidden="true">
+        <div class="term"><div class="term-line" data-i="t1"></div><div class="term-line" data-i="t2"></div><div class="term-line" data-i="t3"></div><div class="term-line ok" data-i="t4"></div></div>
+      </div>
+    </article>
+    <article class="sv" data-k="apps">
+      <div class="sv-row"><h3 data-i="s3h"></h3><p data-i="s3p"></p></div>
+      <div class="sv-vis sv-vis-apps" aria-hidden="true">
+        <div class="dash"><div class="dash-kpi"><b data-n="2418">0</b><span data-i="kpi1"></span></div><div class="dash-kpi"><b data-n="97.3" data-pct>0%</b><span data-i="kpi2"></span></div><div class="dash-chart"><svg viewBox="0 0 300 80" preserveAspectRatio="none"><path class="dash-path" d="M0 62 C30 58 40 40 70 44 S110 70 140 50 S190 20 220 30 S270 10 300 18"/></svg></div></div>
+      </div>
+    </article>
+  </div>
+</section>
 
-    <section>
-      <h2>About Me</h2>
-      <p>
-        I enjoy building practical software, learning deeply, and improving my skills
-        in Java, Python, SQL, web development, and automation.
-      </p>
-    </section>
+<!-- PROCESS -->
+<section class="process" id="process">
+  <h2 class="h2" data-i="pr_h"></h2>
+  <ol class="steps">
+    <li><span class="step-n">1</span><div><h3 data-i="p1h"></h3><p data-i="p1p"></p></div></li>
+    <li><span class="step-n">2</span><div><h3 data-i="p2h"></h3><p data-i="p2p"></p></div></li>
+    <li><span class="step-n">3</span><div><h3 data-i="p3h"></h3><p data-i="p3p"></p></div></li>
+  </ol>
+</section>
 
-    <section>
-      <h2>Projects</h2>
-      <ul>
-        <li>Trading Research Platform</li>
-        <li>Bank Management System in C</li>
-        <li>Java AES/CBC GUI Project</li>
-        <li>Airbnb Management Automation Ideas</li>
-      </ul>
-    </section>
-  </main>
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-grid">
+    <div class="about-text">
+      <h2 class="h2" data-i="ab_h"></h2>
+      <p data-i="ab_p1"></p>
+      <p data-i="ab_p2"></p>
+    </div>
+    <ul class="facts">
+      <li><b data-i="f1b"></b><span data-i="f1s"></span></li>
+      <li><b data-i="f2b"></b><span data-i="f2s"></span></li>
+      <li><b data-i="f3b"></b><span data-i="f3s"></span></li>
+      <li><b data-i="f4b"></b><span data-i="f4s"></span></li>
+    </ul>
+  </div>
+  <div class="marquee" aria-hidden="true"><div class="marquee-in" id="marquee"></div></div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <canvas id="sea2" class="sea sea-small" aria-hidden="true"></canvas>
+  <div class="contact-inner">
+    <h2 class="contact-h" data-i="ct_h"></h2>
+    <p class="contact-p" data-i="ct_p"></p>
+    <a class="contact-mail" href="mailto:yonatanes1@gmail.com" id="mailLink" data-mag>
+      <span class="mail-text">yonatanes1@gmail.com</span>
+      <span class="mail-copied" data-i="copied"></span>
+    </a>
+    <div class="contact-row">
+      <a class="pill" href="mailto:yonatanes1@gmail.com?subject=Project" data-i="ct_b1" data-mag></a>
+      <button class="pill ghost" id="copyBtn" data-i="ct_b2" data-mag></button>
+    </div>
+  </div>
+  <footer class="foot">
+    <span><span data-i="ft"></span> <span id="clock2" class="foot-clock"></span></span>
+    <span>© <span id="year"></span> Yonatan Volsky</span>
+    <span><a href="https://yaffotlv.com" target="_blank" rel="noopener">YaffoTLV</a></span>
+  </footer>
+</section>
+
+</main>
+
+<!-- Project detail panel -->
+<div class="detail" id="detail" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="dTitle">
+  <div class="detail-backdrop" id="detailBackdrop"></div>
+  <article class="detail-panel" id="detailPanel">
+    <button class="detail-close" id="detailClose" aria-label="Close"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div class="detail-media" id="dMedia"></div>
+    <div class="detail-body">
+      <p class="detail-kind" id="dKind"></p>
+      <h2 class="detail-title" id="dTitle"></h2>
+      <p class="detail-desc" id="dDesc"></p>
+      <h3 class="detail-h" id="dDidH"></h3>
+      <ul class="detail-list" id="dDid"></ul>
+      <h3 class="detail-h" id="dStackH"></h3>
+      <ul class="detail-tags" id="dStack"></ul>
+      <div class="detail-actions">
+        <a class="pill" id="dOpen" target="_blank" rel="noopener"></a>
+        <button class="pill ghost" id="dNext"></button>
+      </div>
+    </div>
+  </article>
+</div>
+
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script defer src="gl.js"></script>
+<script defer src="content.js"></script>
+<script defer src="details.js"></script>
+<script defer src="particles.js"></script>
+<script defer src="app.js"></script>
 </body>
 </html>
