@@ -29,7 +29,7 @@
   function render(scramble) {
     document.documentElement.lang = lang;
     document.documentElement.dir = lang === 'he' ? 'rtl' : 'ltr';
-    document.title = lang === 'he' ? 'יונתן וולסקי' : lang === 'ru' ? 'Йонатан Вольский' : 'Yonatan Volsky';
+    document.title = 'Yonik AI Labs · ' + (lang === 'he' ? 'יונתן וולסקי' : lang === 'ru' ? 'Йонатан Вольский' : 'Yonatan Volsky');
     applyText(scramble);
     $$('[data-page]').forEach(a => { a.href = `/${lang === 'he' ? 'he' : 'en'}/${a.dataset.page}`; });
     { const w = $('#waFloat'), m = { he: 'היי יונתן, הגעתי מהאתר שלך', ru: 'Привет, Йонатан! Нашёл тебя через сайт', en: 'Hi Yonatan, I found you through your website' }, l = { he: 'שלח לי הודעה בוואטסאפ', ru: 'Написать мне в WhatsApp', en: 'Message me on WhatsApp' };
@@ -140,6 +140,12 @@
   /* ---------------- detail panel ---------------- */
   let detailOpen = false, detailIndex = 0, lastFocus = null;
   const detail = $('#detail');
+  // WhatsApp button: kept out of the hero, where it would sit on top of the hero's own button.
+  { const w = $('#waFloat'), hero = $('#hero');
+    if (w && hero) {
+      const check = () => { const r = hero.getBoundingClientRect(); w.classList.toggle('wa-away', r.bottom > innerHeight * 0.35); };
+      addEventListener('scroll', check, { passive: true }); addEventListener('resize', check); check();
+    } }
   const SLUGS = { yaffo: 'yaffotlv', sushi: 'sushi-nandaw', chic: 'electric-chic', ron: 'ron-kellner', michal: 'michal-perle', clip: 'smart-clipboard', office: 'law-office', emilia: 'emilia', alisa: 'alisa' };
   function openDetail(i, animate) {
     detailIndex = i; const p = PROJECTS[i]; const [kind, name, desc] = t(p.k); const d = D()[p.k] || { did: [], stack: [] }; const L = D().labels;

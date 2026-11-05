@@ -6,6 +6,9 @@ export const he = {
   kicker: 'מי בונה לך את זה',
   lead: 'אני יונתן, מפתח מתל אביב, יפו. אני בונה לעסקים אתרים, אפליקציות ואוטומציות AI, בעצמי, מהשיחה הראשונה ועד אחרי שהכול באוויר.',
   body: [
+    { h: 'Yonik AI Labs' },
+    { p: 'Yonik AI Labs הוא הסטודיו שלי, השם שתחתיו אני עובד עם לקוחות. אין מאחוריו צוות או סוכנות: אני זה שמדבר איתך, אני זה שבונה, ואני זה שנשאר אחרי ההשקה.' },
+    { p: 'השם עונה על שאלה פשוטה: עם מי אתה עובד. עם עסק, שההצעה והאחריות רשומות עליו, ועם אדם אחד שאתה מכיר בשם.' },
     { h: 'מה אני עושה ביום' },
     { p: 'ביום אני עובד ב־BuzzTech. אני בונה שם מערכות אוטומציה ודוחות ב־Python, ‏JavaScript ו־SQL, למוצר עם בסיס לקוחות גלובלי גדול. זו עבודה על נתונים אמיתיים, הרבה מהם, שצריכים להגיע למקום הנכון בזמן ובלי טעויות.' },
     { p: 'משם מגיע הרבה ממה שאני מביא לעסקים קטנים: הרגל לבנות דברים שרצים לבד, שאפשר לסמוך עליהם, ושלא צריך לטפל בהם כל בוקר. במקביל אני מסיים תואר ראשון במדעי המחשב ב־HIT, המכון הטכנולוגי חולון.' },
@@ -23,6 +26,7 @@ export const he = {
       '**להישאר אחרי ההשקה.** אתר לא נגמר ביום שהוא עולה. אני ממשיך לתמוך, לתקן ולשפר.',
     ] },
     { facts: [
+      ['Yonik AI Labs', 'הסטודיו שלי'],
       ['בסיס', 'תל אביב, יפו'],
       ['עבודה ביום', 'אוטומציה ודוחות ב־BuzzTech'],
       ['כלים', 'Python, JavaScript, SQL'],
@@ -40,6 +44,9 @@ export const en = {
   kicker: 'Who builds it',
   lead: 'I am Yonatan, a developer from Tel Aviv, Jaffa. I build websites, apps and AI automations for businesses myself, from the first call to well after launch.',
   body: [
+    { h: 'Yonik AI Labs' },
+    { p: 'Yonik AI Labs is my studio, the name I work with clients under. There is no team or agency behind it: I am the one you talk to, the one who builds, and the one who stays after launch.' },
+    { p: 'The name answers a simple question: who are you working with. A business, whose name is on the proposal and on the responsibility, and one person you know by name.' },
     { h: 'My day job' },
     { p: 'By day I work at BuzzTech, building data automation and reporting systems in Python, JavaScript and SQL for a product with a large global customer base. It is work on real data, a lot of it, that has to land in the right place, on time, without mistakes.' },
     { p: 'That is where much of what I bring to small businesses comes from: a habit of building things that run on their own, that you can trust, and that do not need looking after every morning. I am also finishing a B.Sc. in Computer Science at HIT, the Holon Institute of Technology.' },
@@ -57,6 +64,7 @@ export const en = {
       '**Staying after launch.** A site is not finished the day it goes live. I keep supporting it, fixing it and making it better.',
     ] },
     { facts: [
+      ['Yonik AI Labs', 'My studio'],
       ['Based in', 'Tel Aviv, Jaffa'],
       ['Day job', 'Data automation and reporting at BuzzTech'],
       ['Tools', 'Python, JavaScript, SQL'],

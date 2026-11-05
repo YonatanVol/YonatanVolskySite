@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>למה אתר מהיר חשוב, ומה עושה אותו מהיר · יונתן וולסקי</title>
+<title>למה אתר מהיר חשוב, ומה עושה אותו מהיר · Yonik AI Labs</title>
 <meta name="description" content="למה מהירות אתר חשובה לעסק, מה מאט אתרים (תמונות, פונטים, סקריפטים, אחסון), מה זה Core Web Vitals במילים פשוטות, ואיך בודקים לבד.">
 <link rel="canonical" href="https://yonatanvolsky.com/he/guides/fast-website">
 <link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/guides/fast-website">
@@ -25,11 +25,11 @@
 <link rel="stylesheet" href="/pages.css?v=ab7c93a0">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ראשי","item":"https://yonatanvolsky.com/?lang=he"},{"@type":"ListItem","position":2,"name":"מדריכים","item":"https://yonatanvolsky.com/he/guides"},{"@type":"ListItem","position":3,"name":"למה אתר מהיר חשוב, ומה עושה אותו מהיר","item":"https://yonatanvolsky.com/he/guides/fast-website"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"הציון שלי ב־PageSpeed נמוך. זה אסון?","acceptedAnswer":{"@type":"Answer","text":"לא בהכרח. תסתכלו על המדדים עצמם ועל ההמלצות, ובעיקר על איך האתר מרגיש בטלפון. ברוב המקרים תיקון התמונות לבד משפר הרבה."}},{"@type":"Question","name":"אפשר להאיץ אתר ב־Wix או בוורדפרס?","acceptedAnswer":{"@type":"Answer","text":"אפשר לשפר: לדחוס תמונות, להוריד תוספים מיותרים, לצמצם פונטים. יש גבול למה שאפשר לעשות בתוך פלטפורמה שטוענת הרבה קוד משלה."}},{"@type":"Question","name":"האם מהירות באמת משפיעה על גוגל?","acceptedAnswer":{"@type":"Answer","text":"גוגל מתייחס לנוחות הגלישה בעמוד, כולל Core Web Vitals, כאחד השיקולים. תוכן רלוונטי חשוב יותר, אבל אתר איטי לא עוזר לאף אחד."}}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"למה אתר מהיר חשוב, ומה עושה אותו מהיר","description":"למה מהירות אתר חשובה לעסק, מה מאט אתרים (תמונות, פונטים, סקריפטים, אחסון), מה זה Core Web Vitals במילים פשוטות, ואיך בודקים לבד.","inLanguage":"he","datePublished":"2026-11-05","dateModified":"2026-11-05","author":{"@type":"Person","name":"יונתן וולסקי","url":"https://yonatanvolsky.com"},"mainEntityOfPage":"https://yonatanvolsky.com/he/guides/fast-website"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"למה אתר מהיר חשוב, ומה עושה אותו מהיר","description":"למה מהירות אתר חשובה לעסק, מה מאט אתרים (תמונות, פונטים, סקריפטים, אחסון), מה זה Core Web Vitals במילים פשוטות, ואיך בודקים לבד.","inLanguage":"he","datePublished":"2026-11-05","dateModified":"2026-11-05","author":{"@type":"Person","name":"יונתן וולסקי","url":"https://yonatanvolsky.com"},"publisher":{"@type":"Organization","name":"Yonik AI Labs","url":"https://yonatanvolsky.com"},"mainEntityOfPage":"https://yonatanvolsky.com/he/guides/fast-website"}</script>
 </head><body>
 <a class="skip" href="#main">דלג לתוכן</a>
 <header class="nav">
-  <a class="brand" href="/?lang=he">yonatan<b>.</b>volsky</a>
+  <a class="brand" href="/?lang=he" aria-label="Yonik AI Labs">Yonik <b>AI</b> Labs</a>
   <nav class="nav-links" aria-label="ניווט"><a href="/he/work">עבודות</a><a href="/he/services">שירותים</a><a href="/he/guides" aria-current="page">מדריכים</a><a href="/he/about">עליי</a></nav>
   <a class="lang-sw" href="/en/guides/fast-website" hreflang="en" lang="en">EN</a>
 </header>
@@ -91,7 +91,7 @@
 <a class="wa-float" href="https://wa.me/972528701670?text=%D7%94%D7%99%D7%99%20%D7%99%D7%95%D7%A0%D7%AA%D7%9F%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%A9%D7%9C%D7%9A" target="_blank" rel="noopener" aria-label="שלח לי הודעה בוואטסאפ" title="שלח לי הודעה בוואטסאפ"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true" fill="currentColor"><path d="M16.04 3C9.4 3 4 8.36 4 14.97c0 2.32.67 4.5 1.84 6.34L4 29l7.9-1.8a12.1 12.1 0 0 0 4.14.73C22.68 27.93 28 22.57 28 15.96 28 9.36 22.68 3 16.04 3Zm0 22.73c-1.3 0-2.58-.24-3.78-.7l-.5-.2-4.7 1.07 1.1-4.5-.33-.5A9.86 9.86 0 0 1 6.2 14.97c0-5.4 4.42-9.8 9.84-9.8 5.43 0 9.75 4.4 9.75 10.8 0 5.4-4.32 9.76-9.75 9.76Zm5.42-7.3c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47a9 9 0 0 1-1.66-2.06c-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.48.71.31 1.27.5 1.7.63.71.23 1.36.2 1.88.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/></svg></a>
 <footer class="foot">
   <nav aria-label="footer"><a href="/he/work">עבודות</a><a href="/he/services">שירותים</a><a href="/he/guides">מדריכים</a><a href="/he/about">עליי</a><a href="/he/process">איך עובדים</a><a href="/he/faq">שאלות נפוצות</a><a href="/he/contact">צור קשר</a></nav>
-  <p>תל אביב, יפו · © 2026 יונתן וולסקי · <a href="mailto:yonatanes1@gmail.com">yonatanes1@gmail.com</a></p>
+  <p>© 2026 Yonik AI Labs · יונתן וולסקי · תל אביב, יפו · <a href="mailto:yonatanes1@gmail.com">yonatanes1@gmail.com</a></p>
 </footer>
 </body>
 </html>

@@ -95,7 +95,7 @@ function check(page) {
 
 function head({ lang, title, description, path, alt, type = 'website', ld = [], image }) {
   const u = UI[lang];
-  const full = path === `/${lang}` ? `${u.name}` : `${title} · ${u.name}`;
+  const full = `${title} · Yonik AI Labs`;
   return `<!doctype html>
 <html lang="${lang}" dir="${u.dir}">
 <head>
@@ -131,7 +131,7 @@ function nav(lang, alt, current) {
   return `<body>
 <a class="skip" href="#main">${lang === 'he' ? 'דלג לתוכן' : 'Skip to content'}</a>
 <header class="nav">
-  <a class="brand" href="/?lang=${lang}">yonatan<b>.</b>volsky</a>
+  <a class="brand" href="/?lang=${lang}" aria-label="Yonik AI Labs">Yonik <b>AI</b> Labs</a>
   <nav class="nav-links" aria-label="${lang === 'he' ? 'ניווט' : 'Sections'}">${['work', 'services', 'guides', 'about'].map(l).join('')}</nav>
   <a class="lang-sw" href="${alt}" hreflang="${u.other}" lang="${u.other}">${u.otherLabel}</a>
 </header>`;
@@ -185,7 +185,7 @@ function foot(lang) {
   return `<a class="wa-float" href="${waUrl(lang)}" target="_blank" rel="noopener" aria-label="${waLabel}" title="${waLabel}">${WA_ICON}</a>
 <footer class="foot">
   <nav aria-label="footer">${links.map(([k, t]) => `<a href="/${lang}/${k}">${t}</a>`).join('')}</nav>
-  <p>${u.place} · © ${new Date().getFullYear()} ${u.name} · <a href="mailto:${MAIL}">${MAIL}</a></p>
+  <p>© ${new Date().getFullYear()} Yonik AI Labs · ${u.name} · ${u.place} · <a href="mailto:${MAIL}">${MAIL}</a></p>
 </footer>
 </body>
 </html>
@@ -211,8 +211,8 @@ function renderPage(page, all) {
     const alt = urlOf(u.other, page.section, page.slug);
     const trail = page.section === 'pages' ? [[c.title, path]] : [[u.sec[page.section], urlOf(lang, page.section)], [c.title, path]];
     const ld = [crumbsLd(lang, trail), ...faqLd(c.faq)];
-    if (page.section === 'guides') ld.push({ '@context': 'https://schema.org', '@type': 'Article', headline: c.title, description: c.description, inLanguage: lang, datePublished: m.date, dateModified: m.date, author: { '@type': 'Person', name: u.name, url: SITE }, mainEntityOfPage: SITE + path });
-    if (page.section === 'services') ld.push({ '@context': 'https://schema.org', '@type': 'Service', name: c.title, description: c.description, areaServed: 'IL', provider: { '@type': 'Person', name: u.name, url: SITE } });
+    if (page.section === 'guides') ld.push({ '@context': 'https://schema.org', '@type': 'Article', headline: c.title, description: c.description, inLanguage: lang, datePublished: m.date, dateModified: m.date, author: { '@type': 'Person', name: u.name, url: SITE }, publisher: { '@type': 'Organization', name: 'Yonik AI Labs', url: SITE }, mainEntityOfPage: SITE + path });
+    if (page.section === 'services') ld.push({ '@context': 'https://schema.org', '@type': 'Service', name: c.title, description: c.description, areaServed: 'IL', provider: { '@type': 'ProfessionalService', name: 'Yonik AI Labs', url: SITE, founder: { '@type': 'Person', name: u.name } } });
     if (page.section === 'work') ld.push({ '@context': 'https://schema.org', '@type': 'CreativeWork', name: c.title, description: c.description, creator: { '@type': 'Person', name: u.name }, ...(m.url ? { url: m.url } : {}), ...(m.year ? { dateCreated: m.year } : {}) });
 
     const siblings = all.filter(x => x.section === page.section && x.slug !== page.slug);
