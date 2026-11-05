@@ -1,4 +1,4 @@
-export const meta = { order: 8, year: '2026', url: null, shot: null, stack: ['macOS', 'Music player', 'FLAC'], related: ['services/apps-and-tools', 'work/smart-clipboard'] };
+export const meta = { order: 8, year: '2026', url: null, shot: null, stack: ['macOS', 'Swift', 'SQLite', 'FLAC'], related: ['services/apps-and-tools', 'work/smart-clipboard'] };
 
 export const he = {
   title: 'Emilia',
@@ -14,6 +14,8 @@ export const he = {
       'ספרייה לפי אלבומים, אמנים, שירים ומועדפים, עם עטיפות.',
       'תיקיות וכוננים חיצוניים כמקורות, ופלייליסטים.',
       'נגינה של FLAC, עם פרטי הקובץ בנגן.',
+      'בלי ענן ובלי חשבון, ואף קובץ לא משתנה. הסרת תיקייה מהספרייה לא מוחקת כלום.',
+      'זוכרת כונן לפי המזהה שלו ולא לפי השם. אפשר לנתק אותו באמצע שיר, וכשמחברים שוב הכל חוזר, מושהה.',
       'כשתיקייה זזה, היא אומרת את זה ומציעה למצוא אותה מחדש. העטיפות, המועדפים והפלייליסטים עוברים איתה, ושום קובץ לא מועתק או נמחק.',
     ] },
     { note: 'פרויקט פרטי, בלי קישור ציבורי.' },
@@ -34,6 +36,8 @@ export const en = {
       'A library by albums, artists, songs and favourites, with cover art.',
       'Folders and external drives as sources, and playlists.',
       'FLAC playback, with the file format shown in the player.',
+      'No cloud, no account, and no file is ever changed. Removing a folder from the library never deletes anything.',
+      'Remembers a drive by its ID, not its name. Eject it mid-song, plug it back in, and everything returns, paused.',
       'When a folder moves, it says so and offers to locate it. Covers, favourites and playlists come along, and nothing is copied or deleted.',
     ] },
     { note: 'Private project, no public link.' },
