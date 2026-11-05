@@ -54,7 +54,7 @@ const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').re
 // Inline markup in copy: **bold** and [text](href). Everything else is escaped.
 const inline = s => esc(s)
   .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
-  .replace(/\[(.+?)\]\((.+?)\)/g, (_, t, h) => `<a href="${h}"${/^https?:/.test(h) ? ' target="_blank" rel="noopener"' : ''}>${t}</a>`);
+  .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, t, h) => `<a href="${h}"${/^https?:/.test(h) ? ' target="_blank" rel="noopener"' : ''}>${t}</a>`);
 
 const urlOf = (lang, section, slug) => section === 'pages' ? `/${lang}/${slug}` : slug ? `/${lang}/${section}/${slug}` : `/${lang}/${section}`;
 const words = blocks => blocks.map(b => [b.h, b.p, b.quote, ...(b.ul || []), ...(b.ol || [])].filter(Boolean).join(' ')).join(' ').split(/\s+/).length;
@@ -116,7 +116,7 @@ function head({ lang, title, description, path, alt, type = 'website', ld = [], 
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;500;900&family=Rubik:wght@300;400;500;600;800&display=swap">
 <link rel="stylesheet" href="/pages.css">
-${ld.map(o => `<script type="application/ld+json">${JSON.stringify(o)}</script>`).join('\n')}
+${ld.map(o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`).join('\n')}
 </head>`;
 }
 
@@ -271,6 +271,7 @@ function sitemap(paths) {
     <xhtml:link rel="alternate" hreflang="en" href="${SITE}/?lang=en"/>
     <xhtml:link rel="alternate" hreflang="he" href="${SITE}/?lang=he"/>
     <xhtml:link rel="alternate" hreflang="ru" href="${SITE}/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE}/"/>
   </url>`];
   for (const key of pairs.keys()) for (const lang of LANGS) {
     urls.push(`  <url><loc>${SITE}/${lang}${key}</loc>${LANGS.map(l => `\n    <xhtml:link rel="alternate" hreflang="${l}" href="${SITE}/${l}${key}"/>`).join('')}

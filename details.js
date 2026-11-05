@@ -8,9 +8,9 @@ en: {
   ron:    { did: ['Professional website for the law office of Adv. Ron Kellner', 'Hebrew right-to-left typography done properly, practice areas and a direct way to reach the office', 'Fast, quiet and credible, which is what a law office needs from a website'], stack: ['Web', 'Hebrew RTL', 'Legal'] },
   michal: { did: ['Personal website for Michal Perle', 'Clean, elegant design with the content doing the talking', 'Hebrew first, with an English version'], stack: ['Web', 'Design', 'Hebrew RTL'] },
   clip:   { did: ['SmartClipboard, my own product: a clipboard manager for macOS', 'Keeps your copy history organized and searchable, so nothing you copied is ever lost', 'Designed and built end to end, including the landing page'], stack: ['macOS', 'Swift', 'Productivity'] },
-  office: { did: ['An AI assistant for a family law practice, built on Claude', 'A set of document tools that speed up the daily paperwork of the office', 'Designed around how the office actually works, not around the tool'], stack: ['AI', 'Claude', 'Automation', 'Documents'] },
-  emilia: { did: ['Emilia, a custom AI assistant built on Claude', 'Tailored to one person\'s workflow and tone'], stack: ['AI', 'Claude'] },
-  alisa:  { did: ['Personal website project'], stack: ['Web'] },
+  office: { did: ['An AI assistant for a law office, built on the Claude API, that answers from the office\'s own case files with page citations', 'A Legal Appendix Builder that assembles a court-ready exhibit bundle', 'Designed around how the office actually works, not around the tool'], stack: ['AI', 'Claude', 'Automation', 'Documents'] },
+  emilia: { did: ['Emilia, a music player for macOS', 'Built for a local library of files, including FLAC, folders and external drives', 'Playlists and a calm, fast interface'], stack: ['macOS', 'Music'] },
+  alisa:  { did: ['A macOS app for photographers: cull hundreds of shots from the keyboard', 'Develop and export straight from the RAW file', 'A Windows version in progress that reads the same edits'], stack: ['macOS', 'Photography', 'RAW'] },
 },
 he: {
   labels: { did: 'מה בניתי', stack: 'כלים', open: 'לאתר החי', close: 'סגירה', next: 'הפרויקט הבא', prev: 'הקודם', private: 'פרויקט פרטי, בלי קישור ציבורי.' },
@@ -20,9 +20,9 @@ he: {
   ron:    { did: ['אתר מקצועי למשרד עורכי הדין של עו"ד רון קלנר', 'טיפוגרפיה עברית מימין לשמאל כמו שצריך, תחומי עיסוק ודרך ישירה להגיע למשרד', 'מהיר, שקט ואמין, בדיוק מה שמשרד עורכי דין צריך מאתר'], stack: ['Web', 'עברית RTL', 'משפטי'] },
   michal: { did: ['אתר אישי למיכל פרלה', 'עיצוב נקי ואלגנטי שנותן לתוכן לדבר', 'עברית קודם, עם גרסה באנגלית'], stack: ['Web', 'עיצוב', 'עברית RTL'] },
   clip:   { did: ['SmartClipboard, המוצר שלי: מנהל לוח העתקה ל־macOS', 'שומר את היסטוריית ההעתקות מסודרת וניתנת לחיפוש, כך ששום דבר שהעתקת לא הולך לאיבוד', 'תוכנן ונבנה מקצה לקצה, כולל דף הנחיתה'], stack: ['macOS', 'Swift', 'פרודוקטיביות'] },
-  office: { did: ['עוזר AI למשרד לדיני משפחה, בנוי על Claude', 'סט כלי מסמכים שמקצרים את הניירת היומיומית של המשרד', 'מעוצב סביב איך שהמשרד באמת עובד, לא סביב הכלי'], stack: ['AI', 'Claude', 'אוטומציה', 'מסמכים'] },
-  emilia: { did: ['Emilia, עוזרת AI מותאמת אישית שנבנתה על Claude', 'מותאמת לשגרת העבודה ולטון של אדם אחד'], stack: ['AI', 'Claude'] },
-  alisa:  { did: ['פרויקט אתר אישי'], stack: ['Web'] },
+  office: { did: ['עוזר AI למשרד עורכי דין, בנוי על Claude, שעונה מתוך תיקי המשרד עם הפניה לעמוד', 'בונה תיק נספחים שמרכיב תיק מוכן לבית המשפט', 'מעוצב סביב איך שהמשרד באמת עובד, לא סביב הכלי'], stack: ['AI', 'Claude', 'אוטומציה', 'מסמכים'] },
+  emilia: { did: ['Emilia, נגן מוזיקה ל־macOS', 'בנוי לספרייה מקומית של קבצים, כולל FLAC, תיקיות וכוננים חיצוניים', 'פלייליסטים וממשק שקט ומהיר'], stack: ['macOS', 'מוזיקה'] },
+  alisa:  { did: ['אפליקציה ל־macOS לצלמים: עוברים על מאות תמונות מהמקלדת', 'מפתחים ומייצאים ישר מקובץ ה־RAW', 'גרסת Windows בבנייה שקוראת את אותן עריכות'], stack: ['macOS', 'צילום', 'RAW'] },
 },
 ru: {
   labels: { did: 'Что сделано', stack: 'Инструменты', open: 'Открыть сайт', close: 'Закрыть', next: 'Следующий проект', prev: 'Предыдущий', private: 'Закрытый проект, публичной ссылки нет.' },
@@ -32,8 +32,8 @@ ru: {
   ron:    { did: ['Профессиональный сайт адвокатской конторы Рона Келлнера', 'Правильная ивритская типографика справа налево, направления практики и прямой контакт', 'Быстрый, спокойный, вызывающий доверие'], stack: ['Web', 'Иврит RTL', 'Юридический'] },
   michal: { did: ['Личный сайт Михаль Перле', 'Чистый элегантный дизайн, где говорит контент', 'Сначала иврит, есть английская версия'], stack: ['Web', 'Дизайн', 'Иврит RTL'] },
   clip:   { did: ['SmartClipboard, мой продукт: менеджер буфера обмена для macOS', 'История копирования упорядочена и ищется, ничего скопированного не теряется', 'Спроектирован и сделан от начала до конца, включая лендинг'], stack: ['macOS', 'Swift', 'Продуктивность'] },
-  office: { did: ['AI-ассистент для практики по семейному праву на базе Claude', 'Набор инструментов для документов, ускоряющих ежедневную бумажную работу', 'Построен вокруг того, как офис работает на самом деле'], stack: ['AI', 'Claude', 'Автоматизация', 'Документы'] },
-  emilia: { did: ['Emilia, персональный AI-ассистент на базе Claude', 'Под рабочий процесс и тон одного человека'], stack: ['AI', 'Claude'] },
-  alisa:  { did: ['Проект личного сайта'], stack: ['Web'] },
+  office: { did: ['AI-ассистент для юридической фирмы на базе Claude, отвечает по материалам дел со ссылками на страницы', 'Сборщик приложений, который готовит пакет документов для суда', 'Построен вокруг того, как офис работает на самом деле'], stack: ['AI', 'Claude', 'Автоматизация', 'Документы'] },
+  emilia: { did: ['Emilia, музыкальный плеер для macOS', 'Для своей медиатеки: FLAC, папки, внешние диски', 'Плейлисты и спокойный быстрый интерфейс'], stack: ['macOS', 'Музыка'] },
+  alisa:  { did: ['Приложение для фотографов на macOS: отбор сотен снимков с клавиатуры', 'Проявка и экспорт прямо из RAW', 'Версия для Windows в работе, читает те же правки'], stack: ['macOS', 'Фото', 'RAW'] },
 }
 };

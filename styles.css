@@ -252,3 +252,11 @@ html[lang=ru] .detail-title{font-family:var(--sans);font-weight:800}
 .detail-actions .pill.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
 .detail-actions .pill:hover{background:var(--brass);color:var(--sea);border-color:var(--brass)}
 @media (max-width:860px){.detail-panel{grid-template-columns:1fr;max-height:94vh}.detail-media{min-height:200px;aspect-ratio:16/10}}
+
+/* links to content pages */
+.sv-more{display:inline-block;margin-top:12px;font-size:14px;color:var(--brass2);border-bottom:1px solid rgba(226,182,111,.4);padding-bottom:2px}
+.sv-more::after{content:" \2192"} html[dir=rtl] .sv-more::after{content:" \2190"}
+.sv-more:hover{color:var(--stone)}
+.foot-links{display:flex;flex-wrap:wrap;gap:6px 18px;width:100%;order:-1}
+.foot-links a{border:0}
+.foot-links a:hover{color:var(--stone)}

@@ -13,6 +13,7 @@ window.PROJECTS = [
 
 window.I18N = {
 en: {
+  nav_guides: 'Guides', more: 'More about this', case_study: 'Full case study', f_work: 'All work', f_process: 'How it works', f_faq: 'FAQ',
   nav_work: 'Work', nav_services: 'What I do', nav_about: 'About', nav_contact: 'Contact',
   hero_where: 'Tel Aviv–Jaffa', hero_first: 'Yonatan', hero_last: 'Volsky',
   hero_sub: 'I build websites, apps and AI automations for businesses. One person, start to finish.',
@@ -46,11 +47,12 @@ en: {
   ron:    ['Law firm', 'Adv. Ron Kellner', 'Professional website for a law office.'],
   michal: ['Personal brand', 'Michal Perle', 'Personal website with a clean, elegant design.'],
   clip:   ['My product', 'SmartClipboard', 'A smart clipboard manager for macOS that keeps your history organized and searchable.'],
-  office: ['AI for a law office', 'Office assistant and tools', 'An AI assistant and a set of document tools that speed up daily work in a family law practice.'],
-  emilia: ['AI', 'Emilia', 'A custom AI assistant built on Claude.'],
-  alisa:  ['Website', 'Alisa', 'Personal website project.'],
+  office: ['AI for a law office', 'Office assistant and tools', 'Two Windows tools for a law office: an exhibit-bundle builder and an AI assistant that answers from the case files.'],
+  emilia: ['macOS app', 'Emilia', 'A Mac music player for a library of files, not streaming.'],
+  alisa:  ['Photo app', 'Alisa', 'A Mac app for photographers: pick the best shots and develop them from RAW.'],
 },
 he: {
+  nav_guides: 'מדריכים', more: 'עוד על זה', case_study: 'לסיפור המלא', f_work: 'כל העבודות', f_process: 'איך עובדים', f_faq: 'שאלות נפוצות',
   nav_work: 'עבודות', nav_services: 'מה אני עושה', nav_about: 'עליי', nav_contact: 'צור קשר',
   hero_where: 'תל אביב–יפו', hero_first: 'יונתן', hero_last: 'וולסקי',
   hero_sub: 'אני בונה אתרים, אפליקציות ואוטומציות AI לעסקים. אדם אחד, מההתחלה ועד הסוף.',
@@ -84,11 +86,12 @@ he: {
   ron:    ['משרד עורכי דין', 'עו"ד רון קלנר', 'אתר מקצועי למשרד עורכי דין.'],
   michal: ['מיתוג אישי', 'מיכל פרלה', 'אתר אישי בעיצוב נקי ואלגנטי.'],
   clip:   ['המוצר שלי', 'SmartClipboard', 'מנהל לוח העתקה חכם ל־macOS ששומר היסטוריה מסודרת וניתנת לחיפוש.'],
-  office: ['AI למשרד עו"ד', 'עוזר משרד וכלים', 'עוזר AI וסט כלי מסמכים שמקצרים את העבודה היומיומית במשרד לדיני משפחה.'],
-  emilia: ['AI', 'Emilia', 'עוזרת AI מותאמת אישית שנבנתה על Claude.'],
-  alisa:  ['אתר', 'Alisa', 'פרויקט אתר אישי.'],
+  office: ['AI למשרד עו"ד', 'עוזר משרד וכלים', 'שני כלים לווינדוס למשרד עורכי דין: בונה תיק נספחים ועוזר AI שעונה מתוך תיקי המשרד.'],
+  emilia: ['אפליקציית macOS', 'Emilia', 'נגן מוזיקה ל־Mac לספרייה של קבצים, לא לסטרימינג.'],
+  alisa:  ['אפליקציית צילום', 'Alisa', 'אפליקציה ל־Mac לצלמים: בוחרים את התמונות הטובות ומפתחים מ־RAW.'],
 },
 ru: {
+  nav_guides: 'Гайды', more: 'Подробнее (EN)', case_study: 'Полный кейс (EN)', f_work: 'Все работы', f_process: 'Как я работаю', f_faq: 'Вопросы',
   nav_work: 'Проекты', nav_services: 'Что я делаю', nav_about: 'Обо мне', nav_contact: 'Контакты',
   hero_where: 'Тель-Авив–Яффо', hero_first: 'Йонатан', hero_last: 'Вольский',
   hero_sub: 'Делаю сайты, приложения и AI-автоматизацию для бизнеса. Один человек, от начала до конца.',
@@ -122,8 +125,8 @@ ru: {
   ron:    ['Юридическая фирма', 'Адвокат Рон Келлнер', 'Профессиональный сайт адвокатской конторы.'],
   michal: ['Личный бренд', 'Михаль Перле', 'Личный сайт в чистом, элегантном стиле.'],
   clip:   ['Мой продукт', 'SmartClipboard', 'Умный менеджер буфера обмена для macOS с удобной историей и поиском.'],
-  office: ['AI для юристов', 'Офисный ассистент и инструменты', 'AI-ассистент и набор инструментов для документов, ускоряющие работу практики по семейному праву.'],
-  emilia: ['AI', 'Emilia', 'Персональный AI-ассистент на базе Claude.'],
-  alisa:  ['Сайт', 'Alisa', 'Личный сайт.'],
+  office: ['AI для юристов', 'Офисный ассистент и инструменты', 'Два приложения для Windows для юридической фирмы: сборщик приложений к делу и AI-ассистент по материалам дел.'],
+  emilia: ['Приложение macOS', 'Emilia', 'Музыкальный плеер для Mac для своей медиатеки, не для стриминга.'],
+  alisa:  ['Фото', 'Alisa', 'Приложение для фотографов на Mac: отбор снимков и проявка RAW.'],
 }
 };

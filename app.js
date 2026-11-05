@@ -31,6 +31,7 @@
     document.documentElement.dir = lang === 'he' ? 'rtl' : 'ltr';
     document.title = lang === 'he' ? 'יונתן וולסקי' : lang === 'ru' ? 'Йонатан Вольский' : 'Yonatan Volsky';
     applyText(scramble);
+    $$('[data-page]').forEach(a => { a.href = `/${lang === 'he' ? 'he' : 'en'}/${a.dataset.page}`; });
     $$('.lang button').forEach(b => b.classList.toggle('on', b.dataset.lang === lang));
     if (soundOn) $('span[data-i]', $('#soundBtn')).textContent = t('sound_on');
     $('#soundBtn').setAttribute('aria-label', soundOn ? t('sound_on') : t('sound'));
@@ -137,6 +138,7 @@
   /* ---------------- detail panel ---------------- */
   let detailOpen = false, detailIndex = 0, lastFocus = null;
   const detail = $('#detail');
+  const SLUGS = { yaffo: 'yaffotlv', sushi: 'sushi-nandaw', chic: 'electric-chic', ron: 'ron-kellner', michal: 'michal-perle', clip: 'smart-clipboard', office: 'law-office', emilia: 'emilia', alisa: 'alisa' };
   function openDetail(i, animate) {
     detailIndex = i; const p = PROJECTS[i]; const [kind, name, desc] = t(p.k); const d = D()[p.k] || { did: [], stack: [] }; const L = D().labels;
     $('#dKind').textContent = kind; $('#dTitle').textContent = name; $('#dDesc').textContent = desc;
@@ -146,6 +148,7 @@
     $('#dMedia').innerHTML = p.shot ? `<img src="${p.shot}" alt="${name}">` : `<span class="glyph">${name.trim()[0]}</span>`;
     const open = $('#dOpen');
     if (p.url) { open.href = p.url; open.textContent = L.open; open.hidden = false; } else { open.hidden = true; }
+    const cs = $('#dCase'); cs.href = `/${lang === 'he' ? 'he' : 'en'}/work/${SLUGS[p.k]}`; cs.textContent = I18N[lang].case_study;
     $('#dNext').textContent = L.next; $('#detailClose').setAttribute('aria-label', L.close);
     const priv = $('#dPriv'); if (priv) priv.remove();
     if (!p.url) { const n = document.createElement('p'); n.id = 'dPriv'; n.className = 'detail-priv'; n.textContent = L.private; $('.detail-actions').before(n); }

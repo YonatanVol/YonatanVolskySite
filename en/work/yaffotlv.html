@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>YaffoTLV · Yonatan Volsky</title>
+<meta name="description" content="A direct-booking website for the Jaffa rental apartment I have run since 2019. Calendar synced with Airbnb and Booking.com, six languages, WhatsApp requests.">
+<link rel="canonical" href="https://yonatanvolsky.com/en/work/yaffotlv">
+<link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/work/yaffotlv">
+<link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/work/yaffotlv">
+<link rel="alternate" hreflang="x-default" href="https://yonatanvolsky.com/en/work/yaffotlv">
+<meta property="og:type" content="website">
+<meta property="og:title" content="YaffoTLV">
+<meta property="og:description" content="A direct-booking website for the Jaffa rental apartment I have run since 2019. Calendar synced with Airbnb and Booking.com, six languages, WhatsApp requests.">
+<meta property="og:url" content="https://yonatanvolsky.com/en/work/yaffotlv">
+<meta property="og:image" content="https://yonatanvolsky.com/shots/yaffo.webp">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#071A2B">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;500;900&family=Rubik:wght@300;400;500;600;800&display=swap">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://yonatanvolsky.com/?lang=en"},{"@type":"ListItem","position":2,"name":"Work","item":"https://yonatanvolsky.com/en/work"},{"@type":"ListItem","position":3,"name":"YaffoTLV","item":"https://yonatanvolsky.com/en/work/yaffotlv"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"YaffoTLV","description":"A direct-booking website for the Jaffa rental apartment I have run since 2019. Calendar synced with Airbnb and Booking.com, six languages, WhatsApp requests.","creator":{"@type":"Person","name":"Yonatan Volsky"},"url":"https://yaffotlv.com","dateCreated":"2019"}</script>
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="brand" href="/?lang=en">yonatan<b>.</b>volsky</a>
+  <nav class="nav-links" aria-label="Sections"><a href="/en/work" aria-current="page">Work</a><a href="/en/services">Services</a><a href="/en/guides">Guides</a><a href="/en/about">About</a></nav>
+  <a class="lang-sw" href="/he/work/yaffotlv" hreflang="he" lang="he">עב</a>
+</header>
+<main id="main" class="page page-work">
+  <nav class="crumbs" aria-label="breadcrumbs"><ol><li><a href="/?lang=en">Home</a></li><li><a href="/en/work">Work</a></li><li aria-current="page">YaffoTLV</li></ol></nav>
+  <header class="page-head">
+    <p class="kicker">Short-term rental · 2019</p>
+    <h1>YaffoTLV</h1>
+    <p class="lead">This one is my own business: a three-room apartment in Jaffa where I have hosted guests since 2019, and the website I built so they can book with me directly.</p>
+    
+  </header>
+  <div class="work-meta">
+    <figure class="shot"><img src="/shots/yaffo.webp" alt="YaffoTLV" width="1280" height="800"></figure>
+    <div class="work-side">
+      <ul class="chips"><li>Next.js</li><li>Postgres</li><li>Drizzle</li><li>iCal sync</li><li>WhatsApp</li><li>SEO</li></ul>
+      <a class="btn" href="https://yaffotlv.com" target="_blank" rel="noopener">Open the live site ↗</a>
+    </div>
+  </div>
+  <article class="prose">
+<dl class="facts"><div><dt>Client</dt><dd>My own business, a rental apartment</dd></div><div><dt>Running since</dt><dd>2019</dd></div><div><dt>Languages</dt><dd>Hebrew, English, Arabic, Russian, French, Spanish</dd></div><div><dt>What I did</dt><dd>Website, booking engine, calendar sync, admin, SEO</dd></div></dl>
+<h2>The situation</h2>
+<p>Most guests come through Airbnb and Booking.com. That works, but every booking goes through a platform that takes a fee and owns the relationship. I wanted a guest who stayed before, or found me on Google, to be able to book with me directly.</p>
+<p>The unusual part: I am both the developer and the owner. Every question guests have asked me over the years went into the site.</p>
+<h2>What I built</h2>
+<ul><li>A site with a gallery, apartment details, a map, reviews and a booking page.</li><li>An availability calendar that pulls booked dates from Airbnb and Booking.com every hour, and publishes its own iCal feed back.</li><li>Pricing by dates and number of guests, up to 8.</li><li>An admin area: block dates, see sync status and bookings.</li><li>Six languages, with Hebrew and Arabic right to left and a Sunday-first calendar.</li><li>Terms, privacy and cancellation pages.</li></ul>
+<h2>Decisions worth explaining</h2>
+<p><strong>Launched without online payment.</strong> Instead of waiting for a payment provider, the site went live with booking ending in a ready-made WhatsApp message to me, with dates, guests and price. I confirm availability and take payment. When payments are connected, one switch turns on full checkout and nothing else changes.</p>
+<p><strong>The same night cannot be booked twice.</strong> The guard lives in the database itself, not just in the code, so two bookings at the same moment cannot take the same date.</p>
+<p><strong>Sync that does not break when a platform does.</strong> If Booking.com does not answer, its last good dates stay in place, and Airbnb keeps updating as usual.</p>
+<p><strong>Facts only.</strong> An early version had a bar saying &quot;3 guests booked this week&quot;. It was not true, so I took it out. Now it only shows things that are always true, like the rating and the direct-booking discount.</p>
+<p><strong>No cookie banner.</strong> No tracking cookies, one cookie for the admin login, and analytics that store nothing on the guest's device.</p>
+<h2>Tools</h2>
+<p>Next.js, Postgres with Drizzle, Resend for email, hosted on Vercel.</p>
+<p>Running an apartment, a guesthouse or anything people book? <a href="/en/services/websites">Here is how I build websites</a>, or <a href="/en/contact">write to me</a>.</p>
+  </article>
+  
+  <section class="more"><h2>Keep reading</h2><div class="grid"><a class="card" href="/en/services/websites">
+  
+  <span class="card-tag">Services</span>
+  <h3>Websites for businesses</h3><p>Fast sites in Hebrew and English, with WhatsApp, booking and basic SEO. Built from scratch and handed over to you.</p>
+</a><a class="card text" href="/en/guides/fast-website">
+  
+  <span class="card-tag">4 min read</span>
+  <h3>Why a fast website matters, and what makes one fast</h3><p>Images, fonts, scripts and hosting: what slows a site down and how to test it yourself.</p>
+</a><a class="card text" href="/en/guides/before-you-order">
+  
+  <span class="card-tag">4 min read</span>
+  <h3>What to prepare before ordering a website or app</h3><p>A checklist of what to prepare before you start, so the project does not stall halfway.</p>
+</a></div></section>
+  <section class="cta">
+  <h2>Have a project in mind?</h2><p>Tell me what you need. I usually reply within a day.</p>
+  <div class="cta-row"><a class="btn" href="mailto:yonatanes1@gmail.com">Write to me</a><a class="btn ghost" href="/en/contact">Contact</a></div>
+</section>
+</main>
+<footer class="foot">
+  <nav aria-label="footer"><a href="/en/work">Work</a><a href="/en/services">Services</a><a href="/en/guides">Guides</a><a href="/en/about">About</a><a href="/en/process">How it works</a><a href="/en/faq">Questions</a><a href="/en/contact">Contact</a></nav>
+  <p>Tel Aviv, Jaffa · © 2026 Yonatan Volsky · <a href="mailto:yonatanes1@gmail.com">yonatanes1@gmail.com</a></p>
+</footer>
+</body>
+</html>

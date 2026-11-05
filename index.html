@@ -52,6 +52,7 @@
   <nav class="nav-links" aria-label="Sections">
     <a href="#work" data-i="nav_work" data-mag></a>
     <a href="#services" data-i="nav_services" data-mag></a>
+    <a href="/en/guides" data-page="guides" data-i="nav_guides" data-mag></a>
     <a href="#about" data-i="nav_about" data-mag></a>
     <a href="#contact" data-i="nav_contact" data-mag></a>
   </nav>
@@ -110,19 +111,19 @@
   </div>
   <div class="sv-list" id="svList">
     <article class="sv" data-k="web">
-      <div class="sv-row"><h3 data-i="s1h"></h3><p data-i="s1p"></p></div>
+      <div class="sv-row"><h3 data-i="s1h"></h3><p data-i="s1p"></p><a class="sv-more" href="/en/services/websites" data-page="services/websites" data-i="more"></a></div>
       <div class="sv-vis sv-vis-web" aria-hidden="true">
         <div class="win"><div class="win-bar"><i></i><i></i><i></i></div><div class="win-body"><div class="sk sk-h"></div><div class="sk sk-p"></div><div class="sk sk-p short"></div><div class="sk-grid"><div class="sk sk-c"></div><div class="sk sk-c"></div><div class="sk sk-c"></div></div></div></div>
       </div>
     </article>
     <article class="sv" data-k="ai">
-      <div class="sv-row"><h3 data-i="s2h"></h3><p data-i="s2p"></p></div>
+      <div class="sv-row"><h3 data-i="s2h"></h3><p data-i="s2p"></p><a class="sv-more" href="/en/services/ai-automation" data-page="services/ai-automation" data-i="more"></a></div>
       <div class="sv-vis sv-vis-ai" aria-hidden="true">
         <div class="term"><div class="term-line" data-i="t1"></div><div class="term-line" data-i="t2"></div><div class="term-line" data-i="t3"></div><div class="term-line ok" data-i="t4"></div></div>
       </div>
     </article>
     <article class="sv" data-k="apps">
-      <div class="sv-row"><h3 data-i="s3h"></h3><p data-i="s3p"></p></div>
+      <div class="sv-row"><h3 data-i="s3h"></h3><p data-i="s3p"></p><a class="sv-more" href="/en/services/apps-and-tools" data-page="services/apps-and-tools" data-i="more"></a></div>
       <div class="sv-vis sv-vis-apps" aria-hidden="true">
         <div class="dash"><div class="dash-kpi"><b data-n="2418">0</b><span data-i="kpi1"></span></div><div class="dash-kpi"><b data-n="97.3" data-pct>0%</b><span data-i="kpi2"></span></div><div class="dash-chart"><svg viewBox="0 0 300 80" preserveAspectRatio="none"><path class="dash-path" d="M0 62 C30 58 40 40 70 44 S110 70 140 50 S190 20 220 30 S270 10 300 18"/></svg></div></div>
       </div>
@@ -176,7 +177,7 @@
   <footer class="foot">
     <span><span data-i="ft"></span> <span id="clock2" class="foot-clock"></span></span>
     <span>© <span id="year"></span> Yonatan Volsky</span>
-    <span><a href="https://yaffotlv.com" target="_blank" rel="noopener">YaffoTLV</a></span>
+    <nav class="foot-links" aria-label="Pages"><a href="/en/work" data-page="work" data-i="f_work"></a><a href="/en/services" data-page="services" data-i="nav_services"></a><a href="/en/guides" data-page="guides" data-i="nav_guides"></a><a href="/en/about" data-page="about" data-i="nav_about"></a><a href="/en/process" data-page="process" data-i="f_process"></a><a href="/en/faq" data-page="faq" data-i="f_faq"></a></nav>
   </footer>
 </section>
 
@@ -197,7 +198,8 @@
       <h3 class="detail-h" id="dStackH"></h3>
       <ul class="detail-tags" id="dStack"></ul>
       <div class="detail-actions">
-        <a class="pill" id="dOpen" target="_blank" rel="noopener"></a>
+        <a class="pill" id="dCase"></a>
+        <a class="pill ghost" id="dOpen" target="_blank" rel="noopener"></a>
         <button class="pill ghost" id="dNext"></button>
       </div>
     </div>

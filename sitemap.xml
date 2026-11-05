@@ -4,5 +4,206 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/?lang=en"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/?lang=he"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://yonatanvolsky.com/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yonatanvolsky.com/"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/he/work/yaffotlv</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/work/yaffotlv"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/work/yaffotlv"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/en/work/yaffotlv</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/work/yaffotlv"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/work/yaffotlv"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/he/services/websites</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/services/websites"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/services/websites"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/en/services/websites</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/services/websites"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/services/websites"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/he/guides/website-cost</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/guides/website-cost"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/guides/website-cost"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/en/guides/website-cost</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/guides/website-cost"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/guides/website-cost"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/he/about</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/about"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/en/about</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/about"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/he/work/sushi-nandaw</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/work/sushi-nandaw"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/work/sushi-nandaw"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/en/work/sushi-nandaw</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/work/sushi-nandaw"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/work/sushi-nandaw"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/he/services/ai-automation</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/services/ai-automation"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/services/ai-automation"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/en/services/ai-automation</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/services/ai-automation"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/services/ai-automation"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/he/guides/hebrew-website</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/guides/hebrew-website"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/guides/hebrew-website"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/en/guides/hebrew-website</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/guides/hebrew-website"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/guides/hebrew-website"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/he/process</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/process"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/process"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/en/process</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/process"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/process"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/he/work/electric-chic</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/work/electric-chic"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/work/electric-chic"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/en/work/electric-chic</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/work/electric-chic"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/work/electric-chic"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/he/services/apps-and-tools</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/services/apps-and-tools"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/services/apps-and-tools"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/en/services/apps-and-tools</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/services/apps-and-tools"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/services/apps-and-tools"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/he/guides/ai-for-small-business</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/guides/ai-for-small-business"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/guides/ai-for-small-business"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/en/guides/ai-for-small-business</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/guides/ai-for-small-business"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/guides/ai-for-small-business"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/he/faq</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/faq"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/en/faq</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/faq"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/he/work/ron-kellner</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/work/ron-kellner"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/work/ron-kellner"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/en/work/ron-kellner</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/work/ron-kellner"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/work/ron-kellner"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/he/guides/freelancer-or-agency</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/guides/freelancer-or-agency"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/guides/freelancer-or-agency"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/en/guides/freelancer-or-agency</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/guides/freelancer-or-agency"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/guides/freelancer-or-agency"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/he/contact</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/contact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/contact"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/en/contact</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/contact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/contact"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/he/work/michal-perle</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/work/michal-perle"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/work/michal-perle"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/en/work/michal-perle</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/work/michal-perle"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/work/michal-perle"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/he/guides/fast-website</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/guides/fast-website"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/guides/fast-website"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/en/guides/fast-website</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/guides/fast-website"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/guides/fast-website"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/he/work/smart-clipboard</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/work/smart-clipboard"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/work/smart-clipboard"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/en/work/smart-clipboard</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/work/smart-clipboard"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/work/smart-clipboard"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/he/guides/before-you-order</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/guides/before-you-order"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/guides/before-you-order"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/en/guides/before-you-order</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/guides/before-you-order"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/guides/before-you-order"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/he/work/law-office</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/work/law-office"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/work/law-office"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/en/work/law-office</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/work/law-office"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/work/law-office"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/he/work/emilia</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/work/emilia"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/work/emilia"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/en/work/emilia</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/work/emilia"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/work/emilia"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/he/work/alisa</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/work/alisa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/work/alisa"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/en/work/alisa</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/work/alisa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/work/alisa"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/he/work</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/work"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/work"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/en/work</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/work"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/work"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/he/services</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/services"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/services"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/en/services</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/services"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/services"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/he/guides</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/guides"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/guides"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/en/guides</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/guides"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/guides"/>
   </url>
 </urlset>
