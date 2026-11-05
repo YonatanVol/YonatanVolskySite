@@ -32,6 +32,8 @@
     document.title = lang === 'he' ? 'יונתן וולסקי' : lang === 'ru' ? 'Йонатан Вольский' : 'Yonatan Volsky';
     applyText(scramble);
     $$('[data-page]').forEach(a => { a.href = `/${lang === 'he' ? 'he' : 'en'}/${a.dataset.page}`; });
+    { const w = $('#waFloat'), m = { he: 'היי יונתן, הגעתי מהאתר שלך', ru: 'Привет, Йонатан! Нашёл тебя через сайт', en: 'Hi Yonatan, I found you through your website' }, l = { he: 'שלח לי הודעה בוואטסאפ', ru: 'Написать мне в WhatsApp', en: 'Message me on WhatsApp' };
+      if (w) { w.href = 'https://wa.me/972528701670?text=' + encodeURIComponent(m[lang]); w.setAttribute('aria-label', l[lang]); w.title = l[lang]; } }
     $$('.lang button').forEach(b => b.classList.toggle('on', b.dataset.lang === lang));
     if (soundOn) $('span[data-i]', $('#soundBtn')).textContent = t('sound_on');
     $('#soundBtn').setAttribute('aria-label', soundOn ? t('sound_on') : t('sound'));

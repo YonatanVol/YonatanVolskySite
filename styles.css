@@ -260,3 +260,11 @@ html[lang=ru] .detail-title{font-family:var(--sans);font-weight:800}
 .foot-links{display:flex;flex-wrap:wrap;gap:6px 18px;width:100%;order:-1}
 .foot-links a{border:0}
 .foot-links a:hover{color:var(--stone)}
+
+/* floating WhatsApp */
+.wa-float{position:fixed;bottom:max(20px,env(safe-area-inset-bottom));inset-inline-end:20px;z-index:85;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#25D366;color:#fff;box-shadow:0 10px 30px -8px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.12) inset;transition:transform .3s var(--ease),box-shadow .3s}
+.wa-float:hover{transform:translateY(-2px) scale(1.04);box-shadow:0 16px 36px -8px rgba(0,0,0,.6)}
+.wa-float:focus-visible{outline:2px solid var(--stone);outline-offset:4px}
+@media (max-width:600px){.wa-float{width:54px;height:54px;inset-inline-end:16px}}
+body.no-scroll .wa-float,.loader:not(.done)~.wa-float{opacity:0;pointer-events:none}
+.wa-float{transition:transform .3s var(--ease),box-shadow .3s,opacity .3s}
