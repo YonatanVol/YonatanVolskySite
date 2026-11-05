@@ -5,7 +5,8 @@
 // { meta, he, en }. A language block is { title, description, kicker, lead, body, faq }.
 // Body blocks: { h }, { p }, { ul: [] }, { ol: [] }, { quote, by }, { facts: [[label, value]] }.
 
-import { readdir, mkdir, writeFile, rm } from 'node:fs/promises';
+import { readdir, mkdir, writeFile, rm, readFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
 import { join, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
@@ -119,7 +120,7 @@ function head({ lang, title, description, path, alt, type = 'website', ld = [], 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;500;900&family=Rubik:wght@300;400;500;600;800&display=swap">
-<link rel="stylesheet" href="/pages.css">
+<link rel="stylesheet" href="/pages.css?v=${ASSET_V['pages.css']}">
 ${ld.map(o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`).join('\n')}
 </head>`;
 }
@@ -290,6 +291,12 @@ ${urls.join('\n')}
 `;
 }
 
+// Content fingerprints for local CSS/JS. Assets are cached for a week, so a
+// changed file must get a new URL or returning visitors keep the old one.
+const ASSETS = ['pages.css', 'styles.css', 'gl.js', 'content.js', 'details.js', 'particles.js', 'app.js'];
+const ASSET_V = {};
+for (const f of ASSETS) ASSET_V[f] = createHash('sha1').update(await readFile(join(ROOT, f))).digest('hex').slice(0, 8);
+
 const all = await load();
 all.forEach(check);
 const files = [...all.flatMap(p => renderPage(p, all)), ...['work', 'services', 'guides'].flatMap(s => renderIndex(s, all))];
@@ -302,3 +309,13 @@ for (const [path, html] of files) {
 }
 await writeFile(join(ROOT, 'sitemap.xml'), sitemap(files.map(f => f[0])));
 console.log(`Built ${files.length} pages from ${all.length} content files.`);
+
+// Stamp the homepage's asset URLs with the same fingerprints.
+const indexPath = join(ROOT, 'index.html');
+let index = await readFile(indexPath, 'utf8');
+for (const f of ASSETS.filter(f => f !== 'pages.css')) {
+  const re = new RegExp(`((?:href|src)=")${f.replace('.', '\\.')}(?:\\?v=\\w+)?"`, 'g');
+  if (!re.test(index)) throw new Error(`index.html does not reference ${f}`);
+  index = index.replace(re, `$1${f}?v=${ASSET_V[f]}"`);
+}
+await writeFile(indexPath, index);
