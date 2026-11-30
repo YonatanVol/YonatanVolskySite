@@ -43,6 +43,7 @@
   }
   $$('.lang button').forEach(b => b.addEventListener('click', () => {
     if (b.dataset.lang === lang) return;
+    window.yvTrack && window.yvTrack('lang_switch', { from: lang, to: b.dataset.lang });
     lang = b.dataset.lang;
     render(true);
     ScrollTrigger.refresh(); setupWork();
@@ -160,6 +161,7 @@
     $('#dNext').textContent = L.next; $('#detailClose').setAttribute('aria-label', L.close);
     const priv = $('#dPriv'); if (priv) priv.remove();
     if (!p.url) { const n = document.createElement('p'); n.id = 'dPriv'; n.className = 'detail-priv'; n.textContent = L.private; $('.detail-actions').before(n); }
+    if (animate) window.yvTrack && window.yvTrack('project_open', { project: p.k });
     if (!detailOpen) {
       detailOpen = true; lastFocus = document.activeElement;
       detail.setAttribute('aria-hidden', 'false'); detail.classList.add('on'); document.body.classList.add('no-scroll');
@@ -350,7 +352,7 @@
   const soundBtn = $('#soundBtn');
   soundBtn.addEventListener('click', () => {
     if (!audio) audio = makeOcean(); if (!audio) return;
-    soundOn = !soundOn; if (audio.ctx.state === 'suspended') audio.ctx.resume();
+    soundOn = !soundOn; window.yvTrack && window.yvTrack('sound_toggle', { on: soundOn }); if (audio.ctx.state === 'suspended') audio.ctx.resume();
     audio.master.gain.cancelScheduledValues(audio.ctx.currentTime);
     audio.master.gain.linearRampToValueAtTime(soundOn ? 0.5 : 0, audio.ctx.currentTime + 1.2);
     soundBtn.setAttribute('aria-pressed', String(soundOn)); soundBtn.classList.toggle('on', soundOn);
