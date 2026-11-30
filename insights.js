@@ -246,7 +246,8 @@
   }
   var CHARTS = {};
   function niceMax(v) {
-    if (v <= 4) return 4;
+    // Small counts get an even top, so the middle gridline is a whole number.
+    if (v <= 10) return Math.max(4, Math.ceil(v / 2) * 2);
     var p = Math.pow(10, Math.floor(Math.log10(v))), f = v / p;
     return (f <= 1 ? 1 : f <= 2 ? 2 : f <= 5 ? 5 : 10) * p;
   }
