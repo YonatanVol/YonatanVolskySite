@@ -350,10 +350,11 @@
       return false;
     }
     sending = true;
-    fetch(ENDPOINT, { method: 'POST', headers: { 'content-type': 'application/json' }, body: body, keepalive: true, credentials: 'omit' })
+    fetch(ENDPOINT, { method: 'POST', headers: { 'content-type': 'application/json' }, body: body, keepalive: true, credentials: 'same-origin' })
       .then(function (res) {
-        // Accepted, or refused for good (a bad batch): either way it does not go again.
-        if (res.ok || (res.status >= 400 && res.status < 500 && res.status !== 429)) delivered(events);
+        // Accepted, or refused for good by api/track.js itself (a bad batch): either way it does not go again.
+        // Anything else (a login wall in front of a preview, a proxy, an outage) is tried again later.
+        if (res.ok || res.status === 400 || res.status === 413 || res.status === 422) delivered(events);
       })
       .catch(function () {})
       .then(function () { sending = false; if (queue.length) schedule(FLUSH_MS); });
