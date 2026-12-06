@@ -187,6 +187,7 @@ function foot(lang) {
   <nav aria-label="footer">${links.map(([k, t]) => `<a href="/${lang}/${k}">${t}</a>`).join('')}</nav>
   <p>© ${new Date().getFullYear()} Yonik AI Labs · ${u.name} · ${u.place} · <a href="mailto:${MAIL}">${MAIL}</a></p>
 </footer>
+<script defer src="/track.js?v=${ASSET_V['track.js']}"></script>
 </body>
 </html>
 `;
@@ -293,7 +294,7 @@ ${urls.join('\n')}
 
 // Content fingerprints for local CSS/JS. Assets are cached for a week, so a
 // changed file must get a new URL or returning visitors keep the old one.
-const ASSETS = ['pages.css', 'styles.css', 'gl.js', 'content.js', 'details.js', 'particles.js', 'app.js'];
+const ASSETS = ['pages.css', 'styles.css', 'gl.js', 'content.js', 'details.js', 'particles.js', 'app.js', 'track.js', 'insights.css', 'insights.js'];
 const ASSET_V = {};
 for (const f of ASSETS) ASSET_V[f] = createHash('sha1').update(await readFile(join(ROOT, f))).digest('hex').slice(0, 8);
 
@@ -310,12 +311,19 @@ for (const [path, html] of files) {
 await writeFile(join(ROOT, 'sitemap.xml'), sitemap(files.map(f => f[0])));
 console.log(`Built ${files.length} pages from ${all.length} content files.`);
 
-// Stamp the homepage's asset URLs with the same fingerprints.
-const indexPath = join(ROOT, 'index.html');
-let index = await readFile(indexPath, 'utf8');
-for (const f of ASSETS.filter(f => f !== 'pages.css')) {
-  const re = new RegExp(`((?:href|src)=")${f.replace('.', '\\.')}(?:\\?v=\\w+)?"`, 'g');
-  if (!re.test(index)) throw new Error(`index.html does not reference ${f}`);
-  index = index.replace(re, `$1${f}?v=${ASSET_V[f]}"`);
+// Stamp the standalone pages the same way: homepage, 404 and the owner dashboard.
+const STAMP = {
+  'index.html': ['styles.css', 'gl.js', 'content.js', 'details.js', 'particles.js', 'app.js', 'track.js'],
+  '404.html': ['track.js'],
+  'insights.html': ['insights.css', 'insights.js'],
+};
+for (const [file, assets] of Object.entries(STAMP)) {
+  const path = join(ROOT, file);
+  let html = await readFile(path, 'utf8');
+  for (const f of assets) {
+    const re = new RegExp(`((?:href|src)="/?)${f.replace('.', '\\.')}(?:\\?v=\\w+)?"`, 'g');
+    if (!re.test(html)) throw new Error(`${file} does not reference ${f}`);
+    html = html.replace(re, `$1${f}?v=${ASSET_V[f]}"`);
+  }
+  await writeFile(path, html);
 }
-await writeFile(indexPath, index);
