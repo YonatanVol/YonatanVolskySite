@@ -147,7 +147,7 @@
       const check = () => { const r = hero.getBoundingClientRect(); w.classList.toggle('wa-away', r.bottom > innerHeight * 0.35); };
       addEventListener('scroll', check, { passive: true }); addEventListener('resize', check); check();
     } }
-  const SLUGS = { yaffo: 'yaffotlv', sushi: 'sushi-nandaw', chic: 'electric-chic', ron: 'ron-kellner', michal: 'michal-perle', clip: 'smart-clipboard', office: 'law-office', emilia: 'emilia', alisa: 'alisa' };
+  const SLUGS = { yaffo: 'yaffotlv', sushi: 'sushi-nandaw', chic: 'electric-chic', michal: 'michal-perle', clip: 'smart-clipboard', office: 'law-office', emilia: 'emilia', alisa: 'alisa' };
   function openDetail(i, animate) {
     detailIndex = i; const p = PROJECTS[i]; const [kind, name, desc] = t(p.k); const d = D()[p.k] || { did: [], stack: [] }; const L = D().labels;
     $('#dKind').textContent = kind; $('#dTitle').textContent = name; $('#dDesc').textContent = desc;

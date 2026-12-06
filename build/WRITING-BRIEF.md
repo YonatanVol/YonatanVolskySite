@@ -29,7 +29,7 @@ Run `node build/build.mjs` from the repo root after writing. It refuses to build
 
 ## Slugs (use these exactly for links)
 
-- work: `yaffotlv`, `sushi-nandaw`, `electric-chic`, `ron-kellner`, `michal-perle`, `smart-clipboard`, `law-office`, `emilia`, `alisa`
+- work: `yaffotlv`, `sushi-nandaw`, `electric-chic`, `michal-perle`, `smart-clipboard`, `law-office`, `emilia`, `alisa`
 - services: `websites`, `ai-automation`, `apps-and-tools`
 - guides: `website-cost`, `hebrew-website`, `ai-for-small-business`, `freelancer-or-agency`, `fast-website`, `before-you-order`
 - pages: `about`, `process`, `faq`, `contact`

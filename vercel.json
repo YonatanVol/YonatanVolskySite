@@ -69,6 +69,16 @@
       "source": "/en",
       "destination": "/?lang=en",
       "permanent": false
+    },
+    {
+      "source": "/he/work/ron-kellner",
+      "destination": "/he/work",
+      "permanent": true
+    },
+    {
+      "source": "/en/work/ron-kellner",
+      "destination": "/en/work",
+      "permanent": true
     }
   ]
 }
