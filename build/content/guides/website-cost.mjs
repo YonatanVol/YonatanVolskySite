@@ -50,7 +50,7 @@ export const he = {
       "**טקסטים ברורים.** אתר יפה עם טקסט מבולבל לא מביא פניות. מה אתם עושים, למי, ואיך יוצרים קשר צריכים להיות ברורים תוך כמה שניות.",
     ] },
     { h: "איך אני עובד עם מחירים" },
-    { p: "אני לא מפרסם מחירון, כי כל אתר אחר. אחרי שיחה קצרה אני שולח הצעה כתובה במחיר קבוע, עם מה שכלול ומה לא. אם משהו משתנה באמצע, מדברים על זה לפני שעושים אותו. אפשר לראות אתרים שבניתי, למשל [סושי ננדו](/he/work/sushi-nandaw) עם הזמנות ותפריט, או [האתר של עו״ד רון קלנר](/he/work/ron-kellner), ולקרוא [מה כולל שירות האתרים](/he/services/websites)." },
+    { p: "אני לא מפרסם מחירון, כי כל אתר אחר. אחרי שיחה קצרה אני שולח הצעה כתובה במחיר קבוע, עם מה שכלול ומה לא. אם משהו משתנה באמצע, מדברים על זה לפני שעושים אותו. אפשר לראות אתרים שבניתי, למשל [סושי ננדו](/he/work/sushi-nandaw) עם הזמנות ותפריט, ולקרוא [מה כולל שירות האתרים](/he/services/websites)." },
   ],
   faq: [
     { q: "אפשר לקבל מחיר בלי שיחה?", a: "אפשר לקבל כיוון, אבל מחיר אמיתי תלוי בהיקף, בשפות ובחיבורים. שיחה של רבע שעה חוסכת הרבה הנחות לא נכונות משני הצדדים." },
@@ -110,7 +110,7 @@ export const en = {
       "**Clear text.** A beautiful site with muddled copy does not bring enquiries. What you do, for whom, and how to reach you should be obvious in a few seconds.",
     ] },
     { h: "How I handle pricing" },
-    { p: "I do not publish a price list, because every site is different. After a short call I send a fixed written quote that says what is included and what is not. If something changes along the way, we talk about it before I do it. You can look at sites I built, like [Sushi Nandaw](/en/work/sushi-nandaw) with ordering and a menu, or the [site for Adv. Ron Kellner](/en/work/ron-kellner), and read [what the website service covers](/en/services/websites)." },
+    { p: "I do not publish a price list, because every site is different. After a short call I send a fixed written quote that says what is included and what is not. If something changes along the way, we talk about it before I do it. You can look at sites I built, like [Sushi Nandaw](/en/work/sushi-nandaw) with ordering and a menu, and read [what the website service covers](/en/services/websites)." },
   ],
   faq: [
     { q: "Can I get a price without a call?", a: "You can get a rough direction, but a real price depends on scope, languages and integrations. A fifteen minute call saves a lot of wrong assumptions on both sides." },

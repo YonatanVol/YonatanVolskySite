@@ -32,7 +32,6 @@ export const he = {
     { ul: [
       '[YaffoTLV](/he/work/yaffotlv): אתר עם הזמנה ישירה לדירת אירוח ביפו. זה העסק שלי מאז 2019, אז האתר בנוי מתוך שאלות אמיתיות של אורחים.',
       '[סושי ננדו](/he/work/sushi-nandaw): אתר הזמנות לבר סושי כשר בבת ים, עם משלוח, איסוף והזמנה ב־QR מהשולחן.',
-      '[עו"ד רון קלנר](/he/work/ron-kellner): אתר למשרד עורכי דין בעברית, אנגלית ורוסית, שנכתב לפי כללי הפרסום של לשכת עורכי הדין.',
       '[מיכל פרלה](/he/work/michal-perle): אתר אישי, עברית קודם ועם גרסה באנגלית.',
       '[ElectricChic](/he/work/electric-chic): אתר לחנות אופניים וקורקינטים חשמליים. נבנה קודם כדמו עובד, כדי שבעל החנות יראה את הדבר האמיתי לפני שהוא מחליט.',
     ] },
@@ -97,7 +96,6 @@ export const en = {
     { ul: [
       '[YaffoTLV](/en/work/yaffotlv): a site with direct booking for a holiday apartment in Jaffa. It is my own business since 2019, so the site is shaped by real guest questions.',
       '[Sushi Nandaw](/en/work/sushi-nandaw): an ordering site for a kosher sushi bar in Bat Yam, with delivery, pickup and QR ordering at the table.',
-      '[Adv. Ron Kellner](/en/work/ron-kellner): a law office site in Hebrew, English and Russian, written within the Israel Bar advertising rules.',
       '[Michal Perle](/en/work/michal-perle): a personal site, Hebrew first with an English version.',
       '[ElectricChic](/en/work/electric-chic): a site for an e-bike and scooter shop, built first as a working demo so the owner could see the real thing before deciding.',
     ] },
