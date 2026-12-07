@@ -134,6 +134,14 @@
     <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/guides/fast-website"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/guides/fast-website"/>
   </url>
+  <url><loc>https://yonatanvolsky.com/he/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/privacy"/>
+  </url>
+  <url><loc>https://yonatanvolsky.com/en/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/privacy"/>
+  </url>
   <url><loc>https://yonatanvolsky.com/he/work/smart-clipboard</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://yonatanvolsky.com/he/work/smart-clipboard"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://yonatanvolsky.com/en/work/smart-clipboard"/>

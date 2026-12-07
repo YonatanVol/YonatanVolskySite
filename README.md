@@ -28,6 +28,11 @@ Site code reports its own steps with `window.yvTrack(name, value)`. The allowed 
 are listed in both `track.js` (`STEPS`) and `api/_lib/validate.js`: `lang_switch`,
 `project_open`, `project_next`, `sound_toggle`, `contact_copy`. A new step needs both.
 
+**The privacy page (`/he/privacy`, `/en/privacy`, from `build/content/pages/privacy.mjs`)
+describes exactly what this records.** Any change to what `track.js` collects, where it
+is stored, how long it is kept, or which outside services the pages load must update
+that page and its date in the same commit.
+
 ### Settings (Vercel → Settings → Environment Variables)
 
 | Name | What |

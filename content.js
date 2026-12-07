@@ -12,7 +12,7 @@ window.PROJECTS = [
 
 window.I18N = {
 en: {
-  nav_guides: 'Guides', more: 'More about this', case_study: 'Full case study', f_work: 'All work', f_process: 'How it works', f_faq: 'FAQ',
+  nav_guides: 'Guides', more: 'More about this', case_study: 'Full case study', f_work: 'All work', f_process: 'How it works', f_faq: 'FAQ', f_privacy: 'Privacy',
   nav_work: 'Work', nav_services: 'What I do', nav_about: 'About', nav_contact: 'Contact',
   hero_where: 'Yonik AI Labs · Tel Aviv, Jaffa', hero_first: 'Yonatan', hero_last: 'Volsky',
   hero_sub: 'Yonik AI Labs is my studio. I build websites, apps and AI automations for businesses. One person, start to finish.',
@@ -50,7 +50,7 @@ en: {
   alisa:  ['Photo app', 'Alisa', 'A Mac app for photographers: pick the best shots and develop them from RAW.'],
 },
 he: {
-  nav_guides: 'מדריכים', more: 'עוד על זה', case_study: 'לסיפור המלא', f_work: 'כל העבודות', f_process: 'איך עובדים', f_faq: 'שאלות נפוצות',
+  nav_guides: 'מדריכים', more: 'עוד על זה', case_study: 'לסיפור המלא', f_work: 'כל העבודות', f_process: 'איך עובדים', f_faq: 'שאלות נפוצות', f_privacy: 'פרטיות',
   nav_work: 'עבודות', nav_services: 'מה אני עושה', nav_about: 'עליי', nav_contact: 'צור קשר',
   hero_where: 'Yonik AI Labs · תל אביב, יפו', hero_first: 'יונתן', hero_last: 'וולסקי',
   hero_sub: 'Yonik AI Labs הוא הסטודיו שלי. אני בונה אתרים, אפליקציות ואוטומציות AI לעסקים. אדם אחד, מההתחלה ועד הסוף.',
@@ -88,7 +88,7 @@ he: {
   alisa:  ['אפליקציית צילום', 'Alisa', 'אפליקציה ל־Mac לצלמים: בוחרים את התמונות הטובות ומפתחים מ־RAW.'],
 },
 ru: {
-  nav_guides: 'Гайды', more: 'Подробнее (EN)', case_study: 'Полный кейс (EN)', f_work: 'Все работы', f_process: 'Как я работаю', f_faq: 'Вопросы',
+  nav_guides: 'Гайды', more: 'Подробнее (EN)', case_study: 'Полный кейс (EN)', f_work: 'Все работы', f_process: 'Как я работаю', f_faq: 'Вопросы', f_privacy: 'Конфиденциальность (EN)',
   nav_work: 'Проекты', nav_services: 'Что я делаю', nav_about: 'Обо мне', nav_contact: 'Контакты',
   hero_where: 'Yonik AI Labs · Тель-Авив, Яффо', hero_first: 'Йонатан', hero_last: 'Вольский',
   hero_sub: 'Yonik AI Labs: моя студия. Делаю сайты, приложения и AI-автоматизацию для бизнеса. Один человек, от начала до конца.',
