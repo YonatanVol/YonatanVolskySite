@@ -180,7 +180,7 @@ function cta(lang) {
 
 function foot(lang) {
   const u = UI[lang];
-  const links = [['work', u.nav.work], ['services', u.nav.services], ['guides', u.nav.guides], ['about', u.nav.about], ['process', lang === 'he' ? 'איך עובדים' : 'How it works'], ['faq', u.faq], ['contact', u.nav.contact]];
+  const links = [['work', u.nav.work], ['services', u.nav.services], ['guides', u.nav.guides], ['about', u.nav.about], ['process', lang === 'he' ? 'איך עובדים' : 'How it works'], ['faq', u.faq], ['contact', u.nav.contact], ['privacy', lang === 'he' ? 'פרטיות' : 'Privacy']];
   const waLabel = lang === 'he' ? 'שלח לי הודעה בוואטסאפ' : 'Message me on WhatsApp';
   return `<a class="wa-float" href="${waUrl(lang)}" target="_blank" rel="noopener" aria-label="${waLabel}" title="${waLabel}">${WA_ICON}</a>
 <footer class="foot">
